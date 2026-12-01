@@ -34,6 +34,11 @@ export PATH='/Users/luke/.local/bin':"$PATH"
 # Add Stripe CLI to path
 export PATH="/Users/luke/.stripe/bin:$PATH"
 
+# Android Studio stuff
+export ANDROID_HOME=$HOME/Library/Android/sdk
+export PATH=$PATH:$ANDROID_HOME/emulator
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+
 # Switch between JDK 17 and 26
 function java-switch() {
     case "$1" in
